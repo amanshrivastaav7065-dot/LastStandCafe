@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080812">
+<title>Last Stand Cafe Game Zone | New Ashok Nagar, Delhi</title>
+<meta name="description" content="PlayStation 5, arcade games and steering wheel gaming at Last Stand Cafe Game Zone, New Ashok Nagar, Delhi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#080812;--panel:#111122;--purple:#9b5cff;--blue:#35c8ff;--white:#f7f5ff;--muted:#aaa8bf}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:85px}
+body{background:var(--bg);color:var(--white);font-family:Inter,Arial,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.container{width:min(1160px,90%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#080812ed;backdrop-filter:blur(14px);border-bottom:1px solid #29233e}
+.nav{min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font:800 19px Orbitron,sans-serif;letter-spacing:1px}.logo span{color:var(--purple)}
+nav{display:flex;gap:23px;color:#d5d2e5;font-size:13px}nav a:hover{color:var(--blue)}
+.btn{display:inline-block;padding:13px 21px;border-radius:9px;font-weight:800;font-size:13px;background:linear-gradient(110deg,var(--purple),#554cff);box-shadow:0 0 25px #8c4fff40}
+.btn.outline{background:transparent;border:1px solid var(--purple);box-shadow:none}
+.hero{min-height:650px;display:flex;align-items:center;position:relative;overflow:hidden;background:linear-gradient(90deg,#070711f5,#070711b8,#07071165),url('https://lh3.googleusercontent.com/XHFiZzKvqFAmDQST01PaRWyXov-oFt98tGpez4CPoCYCk3iiGiq7MJCjV9rfHD1717sqLTLXhAFI51DN=s0') center/cover}
+.hero:after{content:"";position:absolute;inset:auto 0 0;height:150px;background:linear-gradient(transparent,var(--bg))}
+.hero-content{position:relative;z-index:1;padding:90px 0;max-width:720px}
+.eyebrow{color:var(--blue);font-size:12px;font-weight:800;letter-spacing:3px;text-transform:uppercase}
+h1{font:800 clamp(38px,7vw,76px)/1.12 Orbitron,sans-serif;margin:20px 0}
+h1 span,.gradient-text{background:linear-gradient(90deg,#bd8cff,#46d8ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:#d0cddd;max-width:550px;font-size:17px;margin-bottom:28px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap}
+.section{padding:85px 0}.section-head{text-align:center;margin-bottom:42px}
+.section-head h2{font:700 clamp(25px,4vw,39px) Orbitron,sans-serif;margin:10px 0}.section-head p{color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:linear-gradient(145deg,#17172d,#10101d);border:1px solid #292544;border-radius:17px;overflow:hidden;transition:.25s}
+.card:hover{transform:translateY(-6px);border-color:var(--purple);box-shadow:0 12px 35px #8c4fff20}
+.card img{width:100%;height:220px;object-fit:cover;display:block}.card-body{padding:23px}
+.card h3{font:700 17px Orbitron,sans-serif;margin-bottom:9px}.card p{color:var(--muted);font-size:14px}
+.tag{display:inline-block;background:#8c4fff20;color:#c5a1ff;border:1px solid #8c4fff66;padding:5px 10px;border-radius:30px;font-size:10px;font-weight:800;letter-spacing:1px;margin-bottom:12px}
+.price{font-size:22px;font-weight:800;color:var(--blue);margin-top:12px}.price small{font-size:12px;color:var(--muted);font-weight:500}
+.gta{background:linear-gradient(90deg,#080812f5,#080812c9),url('https://lh3.googleusercontent.com/XHFiZzKvqFAmDQST01PaRWyXov-oFt98tGpez4CPoCYCk3iiGiq7MJCjV9rfHD1717sqLTLXhAFI51DN=s0') center/cover;border:1px solid #9b5cff88;border-radius:22px;padding:52px;display:grid;grid-template-columns:1.2fr 1fr;gap:30px;align-items:center;box-shadow:0 0 45px #8c4fff18}
+.gta h2{font:800 clamp(30px,5vw,50px) Orbitron,sans-serif}.gta p{color:#c6c1d5;margin:15px 0}
+.gta-prices{display:grid;grid-template-columns:1fr 1fr;gap:12px}.price-box{padding:20px;background:#17142cdd;border:1px solid #7650b7;border-radius:13px}
+.price-box span{display:block;color:var(--muted);font-size:12px}.price-box strong{font-size:27px;color:#c49aff}.price-box small{font-size:12px;color:var(--muted)}
+.price-table{max-width:800px;margin:auto;border:1px solid #30294a;border-radius:15px;overflow:hidden}
+.price-row{display:flex;justify-content:space-between;gap:20px;padding:19px 23px;border-bottom:1px solid #29243c}.price-row:last-child{border:0}
+.price-row span{color:#d2cfe0}.price-row strong{color:var(--blue);white-space:nowrap}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.gallery a{display:block;overflow:hidden;border-radius:13px;border:1px solid #30294a}
+.gallery img{width:100%;height:245px;object-fit:cover;display:block;transition:transform .45s,filter .35s;filter:brightness(1.08) contrast(1.13) saturate(1.22);image-rendering:auto}.gallery a:hover img{transform:scale(1.07);filter:brightness(1.16) contrast(1.16) saturate(1.3)}
+.card img{filter:brightness(1.08) contrast(1.12) saturate(1.2);transition:filter .35s,transform .45s}.card:hover img{filter:brightness(1.15) contrast(1.15) saturate(1.28);transform:scale(1.025)}
+.photo-viewer{position:fixed;inset:0;z-index:100;background:#03030bf2;display:none;align-items:center;justify-content:center;padding:24px}.photo-viewer.open{display:flex}.photo-viewer img{max-width:min(1100px,94vw);max-height:86vh;object-fit:contain;border-radius:14px;box-shadow:0 0 50px #9b5cff55}.photo-viewer button{position:absolute;top:18px;right:22px;background:#211936;color:#fff;border:1px solid #9b5cff;padding:10px 16px;border-radius:30px;font-size:22px;cursor:pointer}
+.info-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.info{padding:25px;background:var(--panel);border:1px solid #292544;border-radius:15px}
+.info .symbol{font-size:27px;margin-bottom:10px}.info h3{font:700 15px Orbitron,sans-serif;margin-bottom:8px}.info p{color:var(--muted);font-size:14px}
+.reviews{text-align:center}.rating{font-size:36px;color:#ffd36a;font-weight:800}
+.map{width:100%;height:300px;border:0;border-radius:16px;margin-top:28px;filter:grayscale(.25) invert(.9) hue-rotate(220deg)}
+footer{padding:35px 0;border-top:1px solid #29243c;color:var(--muted);text-align:center;font-size:13px}footer strong{color:white}
+.float{position:fixed;right:20px;bottom:20px;z-index:20;background:#20c66b;color:#061b10;padding:14px 19px;border-radius:50px;font-weight:800;box-shadow:0 5px 25px #20c66b55}
+.owner-open{position:fixed;left:16px;bottom:18px;z-index:30;background:#17142c;color:#e9ddff;border:1px solid #9b5cff;padding:11px 15px;border-radius:30px;font-weight:800;font-size:11px;cursor:pointer}
+.owner-panel{display:none;position:fixed;inset:0;z-index:120;background:#05050bf2;overflow:auto;padding:24px 14px}.owner-panel.open{display:block}.owner-box{width:min(560px,100%);margin:25px auto;background:#151329;border:1px solid #8c4fff;border-radius:18px;padding:24px}.owner-box h2{font:700 21px Orbitron,sans-serif;margin-bottom:8px}.owner-box p{color:#bbb6d0;font-size:13px;margin-bottom:17px}.owner-item{padding:15px 0;border-top:1px solid #39304f}.owner-item label{display:block;font-weight:800;margin-bottom:8px}.owner-item input{width:100%;font-size:13px;color:#ddd}.owner-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.owner-actions button{border:1px solid #9b5cff;background:#282044;color:white;padding:11px 15px;border-radius:9px;font-weight:800;cursor:pointer}.owner-actions .save{background:linear-gradient(110deg,#9b5cff,#554cff)}.owner-note{font-size:11px!important;color:#ffdc9a!important;margin-top:14px}
+@media(max-width:800px){nav{display:none}.cards{grid-template-columns:1fr 1fr}.gta{grid-template-columns:1fr;padding:30px}.info-grid{grid-template-columns:1fr}}
+@media(max-width:540px){.hero{min-height:590px}.cards{grid-template-columns:1fr}.gallery{grid-template-columns:1fr 1fr}.gallery img{height:160px}.gta-prices{grid-template-columns:1fr 1fr}.price-row{padding:16px;font-size:13px}.section{padding:65px 0}.logo{font-size:16px}.nav>.btn{padding:10px 13px;font-size:11px}}
+</style>
+</head>
+<body>
+<header><div class="container nav">
+<a class="logo" href="#home">LAST <span>STAND</span></a>
+<nav><a href="#games">Games</a><a href="#gta">GTA 6</a><a href="#pricing">Pricing</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></nav>
+<a class="btn" href="https://wa.me/919990394427?text=Hi%20Last%20Stand%20Cafe%2C%20I%20want%20to%20book%20a%20gaming%20slot.">BOOK NOW</a>
+</div></header>
+
+<main id="home">
+<section class="hero"><div class="container hero-content">
+<div class="eyebrow">NEW ASHOK NAGAR · DELHI</div>
+<h1>YOUR GAME.<br><span>YOUR RULES.</span></h1>
+<p>Ready to play? Experience PlayStation 5, arcade games and an immersive steering wheel experience at Last Stand Cafe Game Zone.</p>
+<div class="hero-actions"><a class="btn" href="#games">EXPLORE GAMES</a><a class="btn outline" href="https://wa.me/919990394427?text=Hi%2C%20I%20want%20to%20book%20a%20slot.">BOOK YOUR SLOT</a></div>
+</div></section>
+
+<section class="section" id="games"><div class="container">
+<div class="section-head"><div class="eyebrow">CHOOSE YOUR EXPERIENCE</div><h2>THE <span class="gradient-text">GAMING ZONE</span></h2><p>Pick your game. Grab your controller. Let the fun begin.</p></div>
+<div class="cards">
+<article class="card"><img src="https://lh3.googleusercontent.com/8_3lsOOFQc0iZe6-Px2zpBaHs8y91F8fnSmu-uKpMEbjndmigusAaZtjIJJ0z2LF_kni7t0IpJQwiqMr=s0" alt="PS5 PlayStation 5 console gaming at Last Stand Cafe"><div class="card-body"><span class="tag">CONSOLE GAMING</span><h3>PLAYSTATION 5</h3><p>Enjoy solo adventures or challenge your friends in multiplayer gaming.</p><div class="price"><span data-price="ps5single">₹120</span> <small>/ hour single player</small></div><div class="price"><span data-price="ps5multi">₹170</span> <small>/ hour multiplayer</small></div></div></article>
+<article class="card"><img src="https://lh3.googleusercontent.com/XHFiZzKvqFAmDQST01PaRWyXov-oFt98tGpez4CPoCYCk3iiGiq7MJCjV9rfHD1717sqLTLXhAFI51DN=s0" alt="Gaming zone at Last Stand Cafe"><div class="card-body"><span class="tag">ARCADE EXPERIENCE</span><h3>ARCADE GAMES</h3><p>Enjoy arcade-style gaming and challenge your friends. Ask us about available games and rates.</p></div></article>
+<article class="card"><img src="https://lh3.googleusercontent.com/Eyo7nbMbjDQuYQiPtAfJd2sjJQPQuPIdKQuaxUFbLGd1lrvDP9VLJETgFJLJmMEubyA1OS3GPW_gNyny=s0" alt="Steering wheel experience at Last Stand Cafe"><div class="card-body"><span class="tag">RACING SIMULATOR</span><h3>STEERING WHEEL EXPERIENCE</h3><p>Take the driver’s seat and enjoy an immersive racing experience with our steering wheel setup.</p><div class="price"><span data-price="wheel">₹199</span> <small>/ hour</small></div></div></article>
+</div></div></section>
+
+<section class="section" id="gta"><div class="container gta">
+<div><span class="tag">SPECIAL GAMING EXPERIENCE</span><h2>GTA 6<br><span class="gradient-text">SPECIAL</span></h2><p>Choose your GTA 6 session and enjoy your gaming time at Last Stand Cafe.</p><a class="btn" href="https://wa.me/919990394427?text=Hi%2C%20I%20want%20to%20book%20GTA%206.">BOOK GTA 6</a></div>
+<div class="gta-prices"><div class="price-box"><span>SINGLE PLAYER</span><strong data-price="gtaSingle">₹199</strong><small>/ hour</small></div><div class="price-box"><span>MULTIPLAYER</span><strong data-price="gtaMulti">₹398</strong><small>/ hour</small></div></div>
+</div></section>
+
+<section class="section" id="pricing"><div class="container">
+<div class="section-head"><div class="eyebrow">SIMPLE & CLEAR</div><h2>GAME <span class="gradient-text">PRICING</span></h2><p>Choose your session and get ready to play.</p></div>
+<div class="price-table">
+<div class="price-row"><span>PS5 · Single Player</span><strong data-price="ps5single">₹120 / hour</strong></div>
+<div class="price-row"><span>PS5 · Multiplayer</span><strong data-price="ps5multi">₹170 / hour</strong></div>
+<div class="price-row"><span>GTA 6 · Single Player</span><strong data-price="gtaSingle">₹199 / hour</strong></div>
+<div class="price-row"><span>GTA 6 · Multiplayer</span><strong data-price="gtaMulti">₹398 / hour</strong></div>
+<div class="price-row"><span>Steering Wheel Experience</span><strong data-price="wheel">₹199 / hour</strong></div>
+</div></div></section>
+
+<section class="section" id="gallery"><div class="container">
+<div class="section-head"><div class="eyebrow">INSIDE THE CAFE</div><h2>REAL <span class="gradient-text">GAMING VIBES</span></h2><p>Original Last Stand Cafe gaming photos — entrance/outdoor shots removed.</p></div>
+<div class="gallery">
+<a href="https://lh3.googleusercontent.com/XHFiZzKvqFAmDQST01PaRWyXov-oFt98tGpez4CPoCYCk3iiGiq7MJCjV9rfHD1717sqLTLXhAFI51DN=s0" target="_blank"><img loading="lazy" src="https://lh3.googleusercontent.com/XHFiZzKvqFAmDQST01PaRWyXov-oFt98tGpez4CPoCYCk3iiGiq7MJCjV9rfHD1717sqLTLXhAFI51DN=s0" alt="Cafe gaming room"></a>
+<a href="https://lh3.googleusercontent.com/HS-Zb0lRa658oAeII5HVOBww1JgCB4OpZqOoHkDe5R2rGVBmcd3IoLEUY-8eA5_aRoeg9WbTppcFbPBn=s0" target="_blank"><img loading="lazy" src="https://lh3.googleusercontent.com/HS-Zb0lRa658oAeII5HVOBww1JgCB4OpZqOoHkDe5R2rGVBmcd3IoLEUY-8eA5_aRoeg9WbTppcFbPBn=s0" alt="Cafe gaming setup video preview"></a>
+<a href="https://lh3.googleusercontent.com/RQok2AlhBXR0_FqOsAQu4cIRtogeyCkZ0dIJGtgZHGQc321cexWas9Li7QEDi_Tv6G81bfQm2Vkx6UOz=s0" target="_blank"><img loading="lazy" src="https://lh3.googleusercontent.com/RQok2AlhBXR0_FqOsAQu4cIRtogeyCkZ0dIJGtgZHGQc321cexWas9Li7QEDi_Tv6G81bfQm2Vkx6UOz=s0" alt="Cafe interior video preview"></a>
+<a href="https://lh3.googleusercontent.com/Eyo7nbMbjDQuYQiPtAfJd2sjJQPQuPIdKQuaxUFbLGd1lrvDP9VLJETgFJLJmMEubyA1OS3GPW_gNyny=s0" target="_blank"><img loading="lazy" src="https://lh3.googleusercontent.com/Eyo7nbMbjDQuYQiPtAfJd2sjJQPQuPIdKQuaxUFbLGd1lrvDP9VLJETgFJLJmMEubyA1OS3GPW_gNyny=s0" alt="PlayStation game session"></a>
+<a href="https://lh3.googleusercontent.com/8_3lsOOFQc0iZe6-Px2zpBaHs8y91F8fnSmu-uKpMEbjndmigusAaZtjIJJ0z2LF_kni7t0IpJQwiqMr=s0" target="_blank"><img loading="lazy" src="https://lh3.googleusercontent.com/8_3lsOOFQc0iZe6-Px2zpBaHs8y91F8fnSmu-uKpMEbjndmigusAaZtjIJJ0z2LF_kni7t0IpJQwiqMr=s0" alt="Gaming controller and screen"></a>
+<a href="https://lh3.googleusercontent.com/X6oI_aY53pKEAANNMyxp2HRlBMpXnxw73lyIIfnYCgiJJpWO4oCcXufthujz1Wp6jXu5Kp1vxw8ZZuEW=s0" target="_blank"><img loading="lazy" src="https://lh3.googleusercontent.com/X6oI_aY53pKEAANNMyxp2HRlBMpXnxw73lyIIfnYCgiJJpWO4oCcXufthujz1Wp6jXu5Kp1vxw8ZZuEW=s0" alt="Cafe multiplayer gaming"></a>
+<a href="https://lh3.googleusercontent.com/qZXDar-FuIVNxl02T-U_wObUSEPZg3wvpFh0j6EPO2gZRlJmdJO7Joc3adYRVWfoBaFfPAfGo-u2cpJl=s0" target="_blank"><img loading="lazy" src="https://lh3.googleusercontent.com/qZXDar-FuIVNxl02T-U_wObUSEPZg3wvpFh0j6EPO2gZRlJmdJO7Joc3adYRVWfoBaFfPAfGo-u2cpJl=s0" alt="Cafe gaming area"></a>
+</div></div></section>
+
+<section class="section reviews"><div class="container">
+<div class="eyebrow">GAMERS LOVE THE EXPERIENCE</div><div class="rating">★ 4.9 / 5</div><p>Based on 41+ Google reviews</p><br>
+<a class="btn outline" href="https://www.google.com/search?q=Last+Stand+Cafe+Game+Zone+New+Ashok+Nagar+reviews" target="_blank">READ GOOGLE REVIEWS</a>
+</div></section>
+
+<section class="section" id="contact"><div class="container">
+<div class="section-head"><div class="eyebrow">FIND YOUR NEXT GAME</div><h2>VISIT <span class="gradient-text">LAST STAND</span></h2><p>Your next gaming session starts here.</p></div>
+<div class="info-grid">
+<div class="info"><div class="symbol">📍</div><h3>OUR LOCATION</h3><p>C-420, Block D, New Ashok Nagar,<br>New Delhi, Delhi – 110096</p></div>
+<div class="info"><div class="symbol">🕙</div><h3>OPEN EVERY DAY</h3><p>Monday – Sunday<br>10:00 AM – 10:00 PM</p></div>
+<div class="info"><div class="symbol">📞</div><h3>CONTACT US</h3><p>+91 9990394427</p><a class="gradient-text" href="tel:+919990394427">Call Now →</a></div>
+</div>
+<div style="text-align:center;margin-top:30px"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Last+Stand+Cafe+Game+Zone%2C+C-420%2C+Block+D%2C+New+Ashok+Nagar%2C+New+Delhi%2C+Delhi+110096" target="_blank">GET DIRECTIONS</a> <a class="btn outline" href="https://wa.me/919990394427?text=Hi%20Last%20Stand%20Cafe">WHATSAPP US</a></div>
+<iframe class="map" loading="lazy" src="https://www.google.com/maps?q=Last%20Stand%20Cafe%20Game%20Zone%2C%20C-420%2C%20Block%20D%2C%20New%20Ashok%20Nagar%2C%20New%20Delhi%2C%20Delhi%20110096&output=embed" title="Map showing Last Stand Cafe location"></iframe>
+</div></section>
+</main>
+<div class="photo-viewer" id="photoViewer" role="dialog" aria-modal="true" aria-label="Expanded cafe photo"><button type="button" id="closePhoto" aria-label="Close photo">✕</button><img id="expandedPhoto" alt="Expanded Last Stand Cafe photo"></div>
+<button class="owner-open" id="openOwnerEditor" type="button">OWNER · EDIT PHOTOS & PRICES</button>
+<div class="owner-panel" id="ownerPanel" aria-modal="true" role="dialog" aria-label="Owner photo editor"><div class="owner-box">
+<h2>OWNER CONTROL PANEL</h2><p>Change the PS5, Arcade and Steering Wheel photos, and update game prices. Changes are saved in this browser/device.</p><h3 style='font-family:Orbitron,sans-serif;margin:12px 0'>UPDATE GAME PHOTOS</h3>
+<div class="owner-item"><label for="ps5Photo">PS5 — PlayStation 5 photo</label><input id="ps5Photo" type="file" accept="image/*"></div>
+<div class="owner-item"><label for="arcadePhoto">Arcade — temporary photo</label><input id="arcadePhoto" type="file" accept="image/*"></div>
+<div class="owner-item"><label for="wheelPhoto">Steering wheel photo</label><input id="wheelPhoto" type="file" accept="image/*"></div>
+<div class="owner-item"><h3 style="font-family:Orbitron,sans-serif;margin-bottom:12px">UPDATE GAME PRICES</h3>
+<label for="pricePs5Single">PS5 · Single Player (₹/hour)</label><input id="pricePs5Single" type="number" min="0" step="1" value="120">
+<label for="pricePs5Multi" style="margin-top:12px">PS5 · Multiplayer (₹/hour)</label><input id="pricePs5Multi" type="number" min="0" step="1" value="170">
+<label for="priceGtaSingle" style="margin-top:12px">GTA 6 · Single Player (₹/hour)</label><input id="priceGtaSingle" type="number" min="0" step="1" value="199">
+<label for="priceGtaMulti" style="margin-top:12px">GTA 6 · Multiplayer (₹/hour)</label><input id="priceGtaMulti" type="number" min="0" step="1" value="398">
+<label for="priceWheel" style="margin-top:12px">Steering Wheel Experience (₹/hour)</label><input id="priceWheel" type="number" min="0" step="1" value="199">
+</div>
+<div class="owner-actions"><button class="save" id="saveOwnerPhotos" type="button">SAVE PHOTOS</button><button id="resetOwnerPhotos" type="button">RESET DEFAULTS</button><button id="closeOwnerEditor" type="button">CLOSE</button></div>
+<p class="owner-note">Important: photos and prices are saved only in this browser/device. To show updates to every visitor, publish the updated website through your hosting/CMS.</p>
+</div></div>
+<footer><div class="container"><strong>LAST STAND CAFE GAME ZONE</strong><br>Game on. Level up. Repeat.<br>© 2026 Last Stand Cafe. All rights reserved.</div></footer>
+<a class="float" href="https://wa.me/919990394427?text=Hi%20Last%20Stand%20Cafe%2C%20I%20want%20to%20book%20a%20gaming%20slot.">WhatsApp ↗</a>
+<script>
+// Tap any gallery photo to view it large; close with the X or backdrop.
+const viewer=document.getElementById('photoViewer');
+const expanded=document.getElementById('expandedPhoto');
+document.querySelectorAll('.gallery a').forEach(link=>link.addEventListener('click',event=>{
+  event.preventDefault(); const img=link.querySelector('img'); expanded.src=img.src; expanded.alt=img.alt; viewer.classList.add('open'); document.body.style.overflow='hidden';
+}));
+function closeViewer(){viewer.classList.remove('open');document.body.style.overflow='';expanded.removeAttribute('src');}
+document.getElementById('closePhoto').addEventListener('click',closeViewer);
+viewer.addEventListener('click',event=>{if(event.target===viewer)closeViewer();});
+document.addEventListener('keydown',event=>{if(event.key==='Escape'){closeViewer();ownerPanel.classList.remove('open');}});
+
+// Owner photo editor: local browser preview/persistence for the three game cards.
+const ownerPanel=document.getElementById('ownerPanel');
+const gameCards=[...document.querySelectorAll('#games .card')];
+const defaultGamePhotos=gameCards.map(card=>card.querySelector('img').src);
+const photoKeys=['lastStandPS5Photo','lastStandArcadePhoto','lastStandWheelPhoto'];
+function applySavedPhotos(){gameCards.forEach((card,i)=>{const saved=localStorage.getItem(photoKeys[i]);if(saved){card.querySelector('img').src=saved;}});}
+applySavedPhotos();
+const priceFields = {
+  ps5single: {input:'pricePs5Single', fallback:'120', suffix:' / hour'},
+  ps5multi: {input:'pricePs5Multi', fallback:'170', suffix:' / hour'},
+  gtaSingle: {input:'priceGtaSingle', fallback:'199', suffix:' / hour'},
+  gtaMulti: {input:'priceGtaMulti', fallback:'398', suffix:' / hour'},
+  wheel: {input:'priceWheel', fallback:'199', suffix:' / hour'}
+};
+function applySavedPrices(){
+  Object.entries(priceFields).forEach(([key, config])=>{
+    const value=localStorage.getItem('lastStandPrice_'+key) || config.fallback;
+    const input=document.getElementById(config.input);
+    if(input) input.value=value;
+    document.querySelectorAll('[data-price="'+key+'"]').forEach(el=>{
+      el.textContent = '₹'+value+(el.closest('.price-row') ? config.suffix : '');
+    });
+  });
+}
+applySavedPrices();
+document.getElementById('openOwnerEditor').addEventListener('click',()=>ownerPanel.classList.add('open'));
+document.getElementById('closeOwnerEditor').addEventListener('click',()=>ownerPanel.classList.remove('open'));
+function readOptimizedImage(file){return new Promise((resolve,reject)=>{const reader=new FileReader();reader.onerror=reject;reader.onload=()=>{const img=new Image();img.onload=()=>{const max=1400,scale=Math.min(1,max/Math.max(img.width,img.height));const canvas=document.createElement('canvas');canvas.width=Math.round(img.width*scale);canvas.height=Math.round(img.height*scale);canvas.getContext('2d').drawImage(img,0,0,canvas.width,canvas.height);resolve(canvas.toDataURL('image/jpeg',0.86));};img.onerror=reject;img.src=reader.result;};reader.readAsDataURL(file);});}
+document.getElementById('saveOwnerPhotos').addEventListener('click',async()=>{const ids=['ps5Photo','arcadePhoto','wheelPhoto'];try{for(let i=0;i<ids.length;i++){const file=document.getElementById(ids[i]).files[0];if(file){const data=await readOptimizedImage(file);localStorage.setItem(photoKeys[i],data);gameCards[i].querySelector('img').src=data;}}Object.entries(priceFields).forEach(([key,config])=>{
+  const input=document.getElementById(config.input);
+  const value=String(Math.max(0,Number(input.value)||0));
+  localStorage.setItem('lastStandPrice_'+key,value);
+});
+applySavedPrices();
+alert('Photos and prices updated in this browser.');}catch(error){alert('Could not save. Please try a smaller image or check the price values.');}});
+document.getElementById('resetOwnerPhotos').addEventListener('click',()=>{
+  photoKeys.forEach((key,i)=>{localStorage.removeItem(key);gameCards[i].querySelector('img').src=defaultGamePhotos[i];document.getElementById(['ps5Photo','arcadePhoto','wheelPhoto'][i]).value='';});
+  Object.keys(priceFields).forEach(key=>localStorage.removeItem('lastStandPrice_'+key));
+  applySavedPrices();
+});
+</script>
+</body></html>
